@@ -286,11 +286,14 @@ body::after {
 // ==========================================================================
 .t-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(2, 1fr);   // 4 cards -> balanced 2x2
   gap: 0;
   border: 1px solid $t-border;
   border-radius: 12px;
   overflow: hidden;
+}
+@media (max-width: 560px) {
+  .t-grid { grid-template-columns: 1fr; }
 }
 .t-card {
   position: relative;
