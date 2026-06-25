@@ -1,91 +1,161 @@
 ---
 permalink: /zh/
 title: "关于我"
-excerpt: "关于我"
-author_profile: true
+excerpt: "李海涛 —— 清华大学博士生，研究方向为代码智能体。"
+author_profile: false
 redirect_from:
   - /about-zh/
   - /about-zh.html
 ---
 
-我是清华大学计算机科学与技术系 [THUIR](http://www.thuir.cn/) 的四年级博士生，导师是 [刘奕群](http://www.thuir.cn/group/~YQLiu/) 教授。
+<!-- ============================= HERO ============================= -->
+<header class="t-hero">
+  <p class="t-hero__path">~/haitao-li<span> $</span></p>
+  <h1 class="t-hero__name">李海涛 <span>Haitao Li</span></h1>
+  <p class="t-hero__line"><span class="t-prompt">&gt;</span><span id="hero-rotator" data-phrases='["清华大学博士生","LLM · Agent · RL","THUIR"]'>清华大学博士生</span><span class="t-cursor">_</span></p>
+  <p class="t-hero__bio">
+    清华大学（THUIR）博士生。我致力于构建强大的自主<b>代码智能体</b>——
+    从训练它们的数据，到引导它们的奖励。
+  </p>
+  <nav class="t-hero__links">
+    <a class="t-link" href="https://scholar.google.com/citations?user=jj5HjKUAAAAJ&hl=zh-CN">scholar</a>
+    <a class="t-link" href="https://github.com/CSHaitao">github</a>
+    <a class="t-link" href="mailto:liht22@mails.tsinghua.edu.cn">email</a>
+  </nav>
+</header>
 
-我的研究重点包括以下领域：
-
-**大语言模型的后训练：** 专注于通过有效的后训练策略提升大语言模型的性能，包括：
-- ✨ **垂直领域知识注入**
-   通过持续预训练或指令微调将专家级知识集成到大语言模型中，以增强其在专业任务上的能力。
-- 📚 **高效强化学习算法**
-  开发更有效和高效的基于强化学习的方法，推动大语言模型在推理和决策方面的能力边界。
-
-**奖励建模与大模型评判：** 探索大语言模型作为奖励模型的潜力和应用，以实现更精确和可扩展的奖励建模，进而促进模型的自动化演进。关键方面包括：
-- 🎯 **性能评估**
-  研究大语言模型如何评估模型能力（如生成质量、推理能力），构建统一的评估框架。
-- 🚀 **模型演进**
-  利用基于大语言模型的评估反馈来指导新模型的设计和优化，加速迭代开发。
-- ⚖️ **偏见缓解**
-  开发更可靠的大模型评判器，减少偏见并增强公平性，确保值得信赖和公正的评估结果。
-
-我也对大语言模型在复杂问题分解与求解、多智能体协作、检索增强生成（RAG）和信息检索方面有浓厚兴趣。期待与这些领域的研究者合作交流！
-
----
-
-教育经历
-======
-* **2022年9月至今** 博士，计算机科学与技术系，清华大学，中国。
-* **2018年9月-2022年6月** 学士，电子信息工程，北京航空航天大学，中国。
-* **2019年9月-2022年6月** 辅修，数学，北京航空航天大学，中国。
-
-
-新闻动态
-======
-* **2025** 🏆 荣获**国家奖学金**、**中国科协青年科技人才培育工程博士生专项**以及**清华大学探臻学者**（全校15人）！
-* **2024年12月** 🎉 荣获**钟士模奖学金**，清华大学计算机系最高荣誉，每年仅授予6名学生。
-* **2024年6月** 🌟 荣幸获得**西贝尔学者奖**，该奖项每年全球仅授予83位学者。[详情](https://www.siebelscholars.com/scholarslist/)。
-
-论文发表
-======
-请参考 [谷歌学术](https://scholar.google.com.hk/citations?user=jj5HjKUAAAAJ&hl=zh-CN) 📚
-
-荣誉奖项
-======
-* 2025 **国家奖学金**
-* 2025 **中国科协青年科技人才培育工程博士生专项**
-* 2025 **清华大学探臻学者**
-* 2024 **钟士模奖学金** 1/6，清华大学计算机系最高荣誉。
-* 2024 [**西贝尔学者奖**](https://www.siebelscholars.com/scholarslist/) 1/83（全球），$30,000。
-* 2023 **国家奖学金**
-* 2022 **北京冬奥会和冬残奥会突出贡献个人**，全国5名志愿者。
-* 2022 **中国大学生自强之星**
-* 2022 天翼奖学金
-* 2022 北京市优秀毕业生
-* 2021 小米特等奖学金
-* 2021 飞young奖学金
-* 2021 华为智能基座奖学金
-* 2021 **北航最高本科生荣誉沈元奖章**
-* 2021 **北航榜样**
-* 2021 挑战杯：北京市一等奖
-* 2021 中国大学生互联网+创新创业大赛：北京市二等奖
-* 2021 集成电路设计竞赛：一等奖，北京市第二名
-* 2021 北京市优秀学生干部
-* 2020 国家奖学金
-* 2020 **美国大学生数学建模竞赛：特等奖提名**，全球前1%。
-* 2020 **中国大学生数学建模竞赛：全国二等奖，北京市一等奖**
-* 2020 数学建模国际赛（MathorCup）：全国二等奖
-
-工作经历
-======
-* **2022年9月至今** 清华大学计研41党支部书记
-* **2022年9月至今** 清华大学计研41带班助理
-* **2021年9月-2022年6月** 校团委志愿服务部部长，北京航空航天大学
-* **2019年9月-2020年6月** 学院学生会主席，北京航空航天大学
-
----
-
-<div class="visitor-map">
-  <h2 class="visitor-map__title">🌍 访客地图</h2>
-  <p class="visitor-map__description">感谢来自世界各地的访问！</p>
-  <div class="visitor-map__container">
-    <script type="text/javascript" id="clustrmaps" src="//clustrmaps.com/map_v2.js?d=ntPmnUOUiTp6VVk_fiKXf6vboAHV_ss2pwMEJguMFOo&cl=ffffff&w=a"></script>
+<!-- ============================= ABOUT ============================= -->
+<section class="t-section reveal">
+  <h2 class="t-h2"><span class="t-h2__idx">// 01</span> 关于我</h2>
+  <div class="t-prose">
+    <p>
+      我是清华大学计算机科学与技术系 <a href="http://www.thuir.cn/">THUIR</a> 的四年级博士生，
+      导师是 <a href="http://www.thuir.cn/group/~YQLiu/">刘奕群</a> 教授。
+      我的研究聚焦于构建强大的自主<b>代码智能体</b>，覆盖从训练数据、长程强化学习到奖励建模的完整链路。
+      非常欢迎与各位研究者和工程师交流合作。
+    </p>
   </div>
-</div>
+</section>
+
+<!-- ============================= EXPERIENCE ============================= -->
+<section id="experience" class="t-section reveal">
+  <h2 class="t-h2"><span class="t-h2__idx">// 02</span> 经历</h2>
+  <ul class="t-log t-log--plain">
+    <li class="t-log__item">
+      <div class="t-log__body">
+        <span class="t-log__org">月之暗面 Moonshot AI <span class="t-dim">Kimi</span></span>
+        <span class="t-log__role">研究实习生</span>
+        <p>优化 <b>Kimi K2.5 / K2.6</b> 的 <b>agentic coding</b> 能力，侧重真实场景下的用户体验。</p>
+      </div>
+    </li>
+    <li class="t-log__item">
+      <div class="t-log__body">
+        <span class="t-log__org">智谱 Zhipu AI</span>
+        <span class="t-log__role">研究实习生</span>
+        <p>参与 <b>GLM-4.5 / 4.6 / 4.7</b> 模型<b>数学推理</b>能力的研发。</p>
+      </div>
+    </li>
+    <li class="t-log__item">
+      <div class="t-log__body">
+        <span class="t-log__org">LegalOne</span>
+        <span class="t-log__role">研发负责人</span>
+        <p>负责 LegalOne 的<b>全部研发过程</b>，端到端推进产品落地。</p>
+      </div>
+    </li>
+  </ul>
+</section>
+
+<!-- ============================= RESEARCH ============================= -->
+<section id="research" class="t-section reveal">
+  <h2 class="t-h2"><span class="t-h2__idx">// 03</span> 研究兴趣</h2>
+  <div class="t-grid">
+    <div class="t-card">
+      <span class="t-card__no">01</span>
+      <h3 class="t-card__title">代码智能体</h3>
+      <p class="t-card__desc">构建能够端到端理解、浏览并修改大型真实代码库的自主智能体。</p>
+    </div>
+    <div class="t-card">
+      <span class="t-card__no">02</span>
+      <h3 class="t-card__title">长程强化学习</h3>
+      <p class="t-card__desc">通过强化学习提升智能体的长程能力——多步规划、持续推理与可靠的任务执行。</p>
+    </div>
+    <div class="t-card">
+      <span class="t-card__no">03</span>
+      <h3 class="t-card__title">信息检索</h3>
+      <p class="t-card__desc">稠密检索、排序与检索增强生成（RAG），让模型在海量知识中找到正确的信息。</p>
+    </div>
+    <div class="t-card">
+      <span class="t-card__no">04</span>
+      <h3 class="t-card__title">奖励建模</h3>
+      <p class="t-card__desc">设计可靠的奖励模型与验证器，用于引导、评估并持续改进智能体的行为。</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= PUBLICATIONS ============================= -->
+<section id="publications" class="t-section reveal">
+  <h2 class="t-h2"><span class="t-h2__idx">// 04</span> 论文发表</h2>
+  <div class="t-callout">
+    <div class="t-callout__text">
+      <h3>完整论文列表请见谷歌学术</h3>
+      <p>涵盖大语言模型、智能体、评测与信息检索等方向。</p>
+    </div>
+    <a class="t-btn" href="https://scholar.google.com/citations?user=jj5HjKUAAAAJ&hl=zh-CN">→ google scholar</a>
+  </div>
+</section>
+
+<!-- ============================= NEWS ============================= -->
+<section id="news" class="t-section reveal">
+  <h2 class="t-h2"><span class="t-h2__idx">// 05</span> 新闻动态</h2>
+  <ul class="t-news">
+    <li><span class="t-news__date">2025</span><p>荣获<b>国家奖学金</b>、<b>中国科协青年科技人才培育工程（博士生专项）</b>以及<b>清华大学探臻学者</b>（全校15人）。</p></li>
+    <li><span class="t-news__date">2024.12</span><p>荣获<b>钟士模奖学金</b>，清华大学计算机系最高荣誉，每年仅授予6名学生。</p></li>
+    <li><span class="t-news__date">2024.06</span><p>荣获<b>西贝尔学者奖</b>，每年全球仅授予83位学者。<a href="https://www.siebelscholars.com/scholarslist/">详情</a>。</p></li>
+  </ul>
+</section>
+
+<!-- ============================= HONORS ============================= -->
+<section id="honors-and-awards" class="t-section reveal">
+  <h2 class="t-h2"><span class="t-h2__idx">// 06</span> 荣誉奖项</h2>
+  <div class="t-tags">
+    <span class="t-tag t-tag--star">国家奖学金 · 2025/2023/2020</span>
+    <span class="t-tag t-tag--star">中国科协青年科技人才培育工程 · 博士生专项 · 2025</span>
+    <span class="t-tag t-tag--star">清华大学探臻学者 · 2025</span>
+    <span class="t-tag t-tag--star">钟士模奖学金 · 计算机系最高荣誉 1/6 · 2024</span>
+    <span class="t-tag t-tag--star">西贝尔学者奖 · 全球 1/83 · 2024</span>
+    <span class="t-tag">北京冬奥会和冬残奥会突出贡献个人 · 2022</span>
+    <span class="t-tag">中国大学生自强之星 · 2022</span>
+    <span class="t-tag">北京市优秀毕业生 · 2022</span>
+    <span class="t-tag">小米特等奖学金 · 2021</span>
+    <span class="t-tag">华为智能基座奖学金 · 2021</span>
+    <span class="t-tag t-tag--star">沈元奖章 · 北航最高本科生荣誉 · 2021</span>
+    <span class="t-tag">北航榜样 · 2021</span>
+    <span class="t-tag">挑战杯 · 北京市一等奖 · 2021</span>
+    <span class="t-tag">集成电路设计竞赛 · 一等奖 · 2021</span>
+    <span class="t-tag t-tag--star">美赛 MCM · 特等奖提名 · 全球前1% · 2020</span>
+    <span class="t-tag">全国大学生数学建模竞赛 · 国家二等奖 · 2020</span>
+  </div>
+</section>
+
+<!-- ============================= EDUCATION ============================= -->
+<section id="education" class="t-section reveal">
+  <h2 class="t-h2"><span class="t-h2__idx">// 07</span> 教育经历</h2>
+  <ul class="t-log">
+    <li class="t-log__item">
+      <span class="t-log__date">2022 — 至今</span>
+      <div class="t-log__body">
+        <span class="t-log__org">清华大学</span>
+        <span class="t-log__role">博士</span>
+        <p>计算机科学与技术</p>
+      </div>
+    </li>
+    <li class="t-log__item">
+      <span class="t-log__date">2018 — 2022</span>
+      <div class="t-log__body">
+        <span class="t-log__org">北京航空航天大学 <span class="t-dim">BUAA</span></span>
+        <span class="t-log__role">学士 · 辅修数学</span>
+        <p>电子信息工程，辅修数学</p>
+      </div>
+    </li>
+  </ul>
+</section>

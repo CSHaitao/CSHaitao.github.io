@@ -1,0 +1,512 @@
+/* ==========================================================================
+   Terminal / Code-style DARK theme — homepage redesign
+   ========================================================================== */
+
+// ---- Tokens --------------------------------------------------------------
+$t-bg          : #0b0d10;
+$t-bg-soft     : #10141a;
+$t-panel       : #0e1217;
+$t-panel-hi    : #131820;
+$t-border      : #1d242d;
+$t-border-soft : #161b22;
+$t-text        : #c2c9d3;
+$t-dim         : #79828f;
+$t-dimmer      : #565f6b;
+$t-bright      : #eaeef3;
+$t-accent      : #b8ff3a;
+$t-accent-2    : #5eead4;            // teal secondary
+$t-accent-soft : rgba(184, 255, 58, .12);
+
+$mono : "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+$sans : "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+// ==========================================================================
+//  Global dark overrides (whole site, for consistency)
+// ==========================================================================
+html { background: $t-bg; }
+body {
+  background: $t-bg;
+  color: $t-text;
+  font-family: $sans;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection { background: $t-accent; color: #0b0d10; }
+
+a { color: $t-accent; text-decoration: none; }
+a:hover { color: $t-accent; text-decoration: underline; text-underline-offset: 3px; }
+
+.page__content h1,
+.page__content h2,
+.page__content h3,
+.page__content h4 { color: $t-bright; }
+
+// Cursor-follow spotlight (added by custom.js)
+.cursor-glow {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    520px circle at var(--mx, 50%) var(--my, -20%),
+    rgba(184, 255, 58, .07),
+    transparent 45%
+  );
+  transition: background .12s ease-out;
+}
+@media (hover: none) { .cursor-glow { display: none; } }
+
+// subtle scanline texture over the whole page
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,.014) 0,
+    rgba(255,255,255,.014) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+  opacity: .5;
+}
+
+.masthead, #main { position: relative; z-index: 1; }
+
+// ==========================================================================
+//  Masthead / nav
+// ==========================================================================
+.masthead {
+  background: rgba(11, 13, 16, .72);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid $t-border;
+  position: sticky;
+  top: 0;
+}
+.greedy-nav { background: transparent !important; }
+
+// brand / site title
+.greedy-nav .masthead__menu-item--lg a {
+  font-family: $mono;
+  font-weight: 700;
+  color: $t-bright !important;
+  letter-spacing: -.01em;
+
+  &::before { content: "› "; color: $t-accent; }
+}
+// other nav links
+.greedy-nav .masthead__menu-item:not(.masthead__menu-item--lg) a {
+  font-family: $mono;
+  font-size: .82rem;
+  color: $t-dim !important;
+  letter-spacing: .01em;
+  transition: color .18s ease;
+
+  &:hover { color: $t-accent !important; text-decoration: none; }
+}
+.greedy-nav .visible-links a::before { background: $t-accent !important; }
+.greedy-nav > button {
+  background: $t-panel !important;
+  color: $t-dim;
+  border: 1px solid $t-border;
+  border-radius: 7px;
+}
+.greedy-nav .hidden-links {
+  background: $t-panel;
+  border: 1px solid $t-border;
+  box-shadow: 0 10px 30px -12px rgba(0,0,0,.8);
+  a { color: $t-dim; &:hover { color: $t-accent; } }
+  &::before { border-bottom-color: $t-border; }
+}
+.greedy-nav .navicon,
+.greedy-nav .navicon::before,
+.greedy-nav .navicon::after { background: $t-text; }
+
+// language switch
+.lang-switch .lang-btn {
+  font-family: $mono;
+  font-size: .8rem;
+  color: $t-dim !important;
+  border: 1px solid $t-border;
+  border-radius: 6px;
+  padding: .3em .7em;
+  transition: all .18s ease;
+  &:hover { color: $t-accent !important; border-color: $t-accent; text-decoration: none; }
+}
+
+// ==========================================================================
+//  Scroll reveal
+// ==========================================================================
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity .65s cubic-bezier(.16,1,.3,1),
+              transform .65s cubic-bezier(.16,1,.3,1);
+}
+.reveal.is-visible { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+// ==========================================================================
+//  HERO
+// ==========================================================================
+.t-hero {
+  padding: 1rem 0 2.6rem;
+  border-bottom: 1px solid $t-border-soft;
+  margin-bottom: 3rem;
+}
+.t-hero__path {
+  font-family: $mono;
+  font-size: .85rem;
+  color: $t-dim;
+  margin: 0 0 1.4rem;
+  span { color: $t-accent; }
+}
+.t-hero__name {
+  font-family: $sans;
+  font-weight: 800;
+  font-size: clamp(2.6rem, 7vw, 4.3rem);
+  line-height: 1.02;
+  letter-spacing: -.035em;
+  color: $t-bright;
+  margin: 0 0 .4rem;
+
+  span {
+    color: $t-dim;
+    font-weight: 500;
+    letter-spacing: -.02em;
+  }
+}
+.t-hero__line {
+  font-family: $mono;
+  font-size: clamp(1.05rem, 2.6vw, 1.5rem);
+  font-weight: 500;
+  color: $t-bright;
+  margin: 0 0 1.5rem;
+
+  .t-prompt { color: $t-accent; margin-right: .5ch; }
+  #hero-rotator { color: $t-accent; }
+}
+.t-cursor {
+  display: inline-block;
+  width: .6ch;
+  color: $t-accent;
+  animation: tBlink 1.05s steps(1) infinite;
+}
+@keyframes tBlink { 50% { opacity: 0; } }
+
+.t-hero__bio {
+  max-width: 44rem;
+  font-size: 1.06rem;
+  line-height: 1.75;
+  color: $t-text;
+  margin: 0 0 1.8rem;
+
+  b, strong { color: $t-bright; font-weight: 600; }
+}
+.t-hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+}
+.t-link {
+  font-family: $mono;
+  font-size: .85rem;
+  color: $t-text !important;
+  padding: .5em .9em;
+  border: 1px solid $t-border;
+  border-radius: 7px;
+  background: $t-panel;
+  transition: all .18s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: .5ch;
+
+  &::before { content: "["; color: $t-dimmer; }
+  &::after  { content: "]"; color: $t-dimmer; }
+
+  &:hover {
+    color: $t-accent !important;
+    border-color: $t-accent;
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 0 0 1px rgba(184,255,58,.25), 0 8px 20px -12px rgba(184,255,58,.5);
+    &::before, &::after { color: $t-accent; }
+  }
+}
+
+// ==========================================================================
+//  Section scaffolding
+// ==========================================================================
+.t-section { margin: 0 0 3.4rem; scroll-margin-top: 90px; }
+
+.t-h2 {
+  font-family: $mono;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: $t-bright;
+  letter-spacing: .01em;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  border: 0;
+  display: flex;
+  align-items: baseline;
+  gap: .7ch;
+
+  .t-h2__idx { color: $t-accent; font-weight: 500; }
+  &::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    margin-left: .6rem;
+    background: linear-gradient(90deg, $t-border, transparent);
+    align-self: center;
+  }
+}
+
+// ==========================================================================
+//  About prose
+// ==========================================================================
+.t-prose {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: $t-text;
+  max-width: 46rem;
+
+  a { border-bottom: 1px solid rgba(184,255,58,.4); }
+  b, strong { color: $t-bright; font-weight: 600; }
+}
+
+// ==========================================================================
+//  Research grid (bordered cells, numbered)
+// ==========================================================================
+.t-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 0;
+  border: 1px solid $t-border;
+  border-radius: 12px;
+  overflow: hidden;
+}
+.t-card {
+  position: relative;
+  padding: 1.5rem 1.5rem 1.6rem;
+  border-right: 1px solid $t-border;
+  border-bottom: 1px solid $t-border;
+  background: $t-panel;
+  transition: background .2s ease;
+
+  &:hover {
+    background: $t-panel-hi;
+    .t-card__title { color: $t-accent; }
+  }
+  &__no {
+    font-family: $mono;
+    font-size: .8rem;
+    color: $t-accent;
+    display: block;
+    margin-bottom: .7rem;
+  }
+  &__title {
+    font-size: 1.12rem;
+    font-weight: 700;
+    color: $t-bright;
+    margin: 0 0 .45rem;
+    transition: color .2s ease;
+  }
+  &__desc {
+    font-size: .93rem;
+    line-height: 1.6;
+    color: $t-dim;
+    margin: 0;
+  }
+}
+
+// ==========================================================================
+//  Terminal log (Experience / Education)
+// ==========================================================================
+.t-log { margin: 0; padding: 0; list-style: none; }
+.t-log--plain .t-log__item { grid-template-columns: 1fr; }
+.t-log__item {
+  display: grid;
+  grid-template-columns: 9.5rem 1fr;
+  gap: 1.4rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid $t-border-soft;
+  transition: border-color .2s ease;
+
+  &:last-child { border-bottom: 1px solid $t-border-soft; }
+  &:hover {
+    border-color: rgba(184,255,58,.3);
+    .t-log__org::before { color: $t-accent; }
+  }
+
+  .t-log__date {
+    font-family: $mono;
+    font-size: .82rem;
+    color: $t-dim;
+    padding-top: .15rem;
+  }
+  .t-log__org {
+    font-weight: 700;
+    color: $t-bright;
+    font-size: 1.05rem;
+    display: block;
+    &::before { content: "▍"; color: $t-dimmer; margin-right: .5ch; transition: color .2s ease; }
+    .t-dim { color: $t-dim; font-weight: 500; font-size: .92rem; }
+  }
+  .t-log__role {
+    font-family: $mono;
+    font-size: .8rem;
+    color: $t-accent;
+    display: inline-block;
+    margin: .25rem 0 .5rem;
+  }
+  p { margin: 0; font-size: .96rem; line-height: 1.65; color: $t-text;
+      b, strong { color: $t-bright; font-weight: 600; } }
+}
+
+@media (max-width: 600px) {
+  .t-log__item { grid-template-columns: 1fr; gap: .4rem; }
+}
+
+// ==========================================================================
+//  News
+// ==========================================================================
+.t-news { margin: 0; padding: 0; list-style: none; }
+.t-news li {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+  gap: 1rem;
+  padding: .85rem 0;
+  border-bottom: 1px solid $t-border-soft;
+  font-size: .97rem;
+  line-height: 1.6;
+  color: $t-text;
+
+  .t-news__date { font-family: $mono; font-size: .82rem; color: $t-accent; }
+  b, strong { color: $t-bright; font-weight: 600; }
+  p { margin: 0; }
+}
+
+// ==========================================================================
+//  Publications callout
+// ==========================================================================
+.t-callout {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem 1.6rem;
+  padding: 1.6rem 1.8rem;
+  border: 1px solid $t-border;
+  border-radius: 12px;
+  background:
+    linear-gradient(180deg, $t-panel-hi, $t-panel);
+  position: relative;
+
+  &::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 3px;
+    background: $t-accent;
+    border-radius: 12px 0 0 12px;
+  }
+  &__text {
+    flex: 1 1 260px;
+    h3 { margin: 0 0 .25rem; color: $t-bright; font-size: 1.1rem; font-weight: 700; }
+    p  { margin: 0; color: $t-dim; font-size: .92rem; }
+  }
+}
+.t-btn {
+  font-family: $mono;
+  font-size: .9rem;
+  font-weight: 500;
+  color: #0b0d10 !important;
+  background: $t-accent;
+  padding: .7em 1.3em;
+  border-radius: 8px;
+  white-space: nowrap;
+  transition: transform .18s ease, box-shadow .18s ease;
+
+  &:hover {
+    text-decoration: none;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 26px -10px rgba(184,255,58,.7);
+  }
+}
+
+// ==========================================================================
+//  Honors / award tags
+// ==========================================================================
+.t-tags { display: flex; flex-wrap: wrap; gap: .55rem; }
+.t-tag {
+  font-family: $mono;
+  font-size: .82rem;
+  color: $t-text;
+  background: $t-panel;
+  border: 1px solid $t-border;
+  border-radius: 6px;
+  padding: .45em .8em;
+  transition: all .18s ease;
+
+  &::before { content: "#"; color: $t-dimmer; margin-right: .3ch; }
+  &:hover { border-color: $t-accent; color: $t-bright; transform: translateY(-2px); }
+
+  &--star {
+    color: $t-bright;
+    border-color: rgba(184,255,58,.4);
+    &::before { content: "★"; color: $t-accent; }
+  }
+}
+
+// ==========================================================================
+//  Footer + sidebar (dark)
+// ==========================================================================
+.page__footer {
+  background: $t-bg-soft !important;
+  border-top: 1px solid $t-border;
+  color: $t-dim;
+  a { color: $t-dim; }
+}
+.page__footer-follow .social-icons a { color: $t-dim; }
+
+.sidebar .author__name { color: $t-bright; }
+.author__avatar img {
+  border: 2px solid $t-border;
+  border-radius: 10px;
+}
+
+// ==========================================================================
+//  Theme compatibility overrides (neutralize light-theme content styles)
+// ==========================================================================
+.page__content {
+  font-family: $sans;
+  color: $t-text;
+
+  h1, h2, h3, h4 { border: 0 !important; padding-bottom: 0; }
+  h2 { margin-bottom: 1.5rem; }
+
+  a { color: $t-accent; }
+  a:hover { color: $t-accent; }
+
+  // keep custom lists clean
+  ul.t-log, ul.t-news { padding: 0; }
+}
+
+// Centered single-column layout (no sidebar on home)
+@include breakpoint($large) {
+  .page {
+    float: none;
+    width: auto;
+    max-width: 780px;
+    margin: 0 auto;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+#main { max-width: 1100px; }

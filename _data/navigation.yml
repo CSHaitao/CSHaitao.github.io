@@ -1,16 +1,16 @@
 # main links links
 main:
-  - title: "Education"
-    url: /#education-and-experience
-  
-  - title: "News"
+  - title: "experience"
+    url: /#experience
+
+  - title: "research"
+    url: /#research
+
+  - title: "news"
     url: /#news
-    
-  - title: "Papers"
-    url: /#papers
 
-  - title: "Honors and Awards"
-    url: /#honors-and-awards  
+  - title: "honors"
+    url: /#honors-and-awards
 
-
-  
+  - title: "education"
+    url: /#education
