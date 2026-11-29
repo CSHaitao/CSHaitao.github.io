@@ -110,6 +110,8 @@ redirect_from:
 <section id="news" class="t-section reveal">
   <h2 class="t-h2"><span class="t-h2__idx">// 05</span> news</h2>
   <ul class="t-news">
+    <li><span class="t-news__date">2026</span><p>🏆 Honored to be awarded the <b>2026 Baidu Scholarship</b> (百度奖学金, 10 recipients worldwide).</p></li>
+    <li><span class="t-news__date">2026</span><p>🏆 Selected for the <b>CIE-Tencent PhD Research Incentive Program</b> (中国电子学会-腾讯博士生科研激励计划).</p></li>
     <li><span class="t-news__date">2025</span><p>Honored to receive the <b>China National Scholarship</b>, <b>CAST Young Talent Development Program (PhD Track)</b>, and <b>Tsinghua University Tanzen Scholar</b> (15 recipients university-wide).</p></li>
     <li><span class="t-news__date">2024.12</span><p>Awarded the <b>Shimo Zhong Scholarship</b>, the highest honor in the Department of Computer Science at Tsinghua University (6 students per year).</p></li>
     <li><span class="t-news__date">2024.06</span><p>Received the <b>Siebel Scholars Award</b>, given annually to only 83 scholars worldwide. <a href="https://www.siebelscholars.com/scholarslist/">Details</a>.</p></li>
@@ -120,6 +122,8 @@ redirect_from:
 <section id="honors-and-awards" class="t-section reveal">
   <h2 class="t-h2"><span class="t-h2__idx">// 06</span> honors &amp; awards</h2>
   <div class="t-tags">
+    <span class="t-tag t-tag--star">Baidu Scholarship · 10 recipients worldwide · 2026</span>
+    <span class="t-tag t-tag--star">CIE-Tencent PhD Research Incentive Program · 2026</span>
     <span class="t-tag t-tag--star">China National Scholarship · 2025/2023/2020</span>
     <span class="t-tag t-tag--star">CAST Young Talent Program · PhD Track · 2025</span>
     <span class="t-tag t-tag--star">Tsinghua Tanzen Scholar · 2025</span>

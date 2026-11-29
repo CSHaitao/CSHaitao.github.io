@@ -108,6 +108,8 @@ redirect_from:
 <section id="news" class="t-section reveal">
   <h2 class="t-h2"><span class="t-h2__idx">// 05</span> 新闻动态</h2>
   <ul class="t-news">
+    <li><span class="t-news__date">2026</span><p>🏆 荣获<b>2026 年百度奖学金</b>（全球仅10人）。</p></li>
+    <li><span class="t-news__date">2026</span><p>🏆 入选<b>中国电子学会-腾讯博士生科研激励计划</b>。</p></li>
     <li><span class="t-news__date">2025</span><p>荣获<b>国家奖学金</b>、<b>中国科协青年科技人才培育工程（博士生专项）</b>以及<b>清华大学探臻学者</b>（全校15人）。</p></li>
     <li><span class="t-news__date">2024.12</span><p>荣获<b>钟士模奖学金</b>，清华大学计算机系最高荣誉，每年仅授予6名学生。</p></li>
     <li><span class="t-news__date">2024.06</span><p>荣获<b>西贝尔学者奖</b>，每年全球仅授予83位学者。<a href="https://www.siebelscholars.com/scholarslist/">详情</a>。</p></li>
@@ -118,6 +120,8 @@ redirect_from:
 <section id="honors-and-awards" class="t-section reveal">
   <h2 class="t-h2"><span class="t-h2__idx">// 06</span> 荣誉奖项</h2>
   <div class="t-tags">
+    <span class="t-tag t-tag--star">百度奖学金 · 全球10人 · 2026</span>
+    <span class="t-tag t-tag--star">中国电子学会-腾讯博士生科研激励计划 · 2026</span>
     <span class="t-tag t-tag--star">国家奖学金 · 2025/2023/2020</span>
     <span class="t-tag t-tag--star">中国科协青年科技人才培育工程 · 博士生专项 · 2025</span>
     <span class="t-tag t-tag--star">清华大学探臻学者 · 2025</span>
