@@ -32,8 +32,10 @@ redirect_from:
       I am a fourth-year Ph.D. student at <a href="http://www.thuir.cn/">THUIR</a>,
       Department of Computer Science and Technology, Tsinghua University, advised by
       Prof. <a href="http://www.thuir.cn/group/~YQLiu/">Yiqun Liu</a>.
-      My research centers on building capable, autonomous <b>code agents</b> — spanning the
-      full stack from training data and long-horizon reinforcement learning to reward modeling.
+      My research centers on building capable, autonomous <b>code agents</b> and
+      <b>RL scaling</b> — continuously scaling reinforcement learning to push the
+      frontier of model capabilities. My work spans the full stack from training data
+      and long-horizon reinforcement learning to reward modeling.
       I'm always happy to connect and collaborate with fellow researchers and engineers.
     </p>
   </div>
@@ -136,7 +138,6 @@ redirect_from:
     <span class="t-tag t-tag--star">Shimo Zhong Scholarship · 1/6 · 2024</span>
     <span class="t-tag t-tag--star">Siebel Scholars Award · 1/83 worldwide · 2024</span>
     <span class="t-tag">Outstanding Contribution · Beijing Winter Olympics · 2022</span>
-    <span class="t-tag">Self-improvement Star of Chinese College Students · 2022</span>
     <span class="t-tag">Excellent Graduate of Beijing · 2022</span>
     <span class="t-tag">Xiaomi Scholarship · Special Award · 2021</span>
     <span class="t-tag">Huawei Intelligent Pedestal Scholarship · 2021</span>

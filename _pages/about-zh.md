@@ -31,7 +31,9 @@ redirect_from:
     <p>
       我是清华大学计算机科学与技术系 <a href="http://www.thuir.cn/">THUIR</a> 的四年级博士生，
       导师是 <a href="http://www.thuir.cn/group/~YQLiu/">刘奕群</a> 教授。
-      我的研究聚焦于构建强大的自主<b>代码智能体</b>，覆盖从训练数据、长程强化学习到奖励建模的完整链路。
+      我的研究聚焦于构建强大的自主<b>代码智能体</b>与 <b>RL Scaling</b>，
+      希望通过持续推进 RL 的规模化扩展，不断突破模型能力的上限。
+      研究覆盖从训练数据、长程强化学习到奖励建模的完整链路。
       非常欢迎与各位研究者和工程师交流合作。
     </p>
   </div>
@@ -134,7 +136,6 @@ redirect_from:
     <span class="t-tag t-tag--star">钟士模奖学金 · 计算机系最高荣誉 1/6 · 2024</span>
     <span class="t-tag t-tag--star">西贝尔学者奖 · 全球 1/83 · 2024</span>
     <span class="t-tag">北京冬奥会和冬残奥会突出贡献个人 · 2022</span>
-    <span class="t-tag">中国大学生自强之星 · 2022</span>
     <span class="t-tag">北京市优秀毕业生 · 2022</span>
     <span class="t-tag">小米特等奖学金 · 2021</span>
     <span class="t-tag">华为智能基座奖学金 · 2021</span>
