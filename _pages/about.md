@@ -33,9 +33,10 @@ redirect_from:
       Department of Computer Science and Technology, Tsinghua University, advised by
       Prof. <a href="http://www.thuir.cn/group/~YQLiu/">Yiqun Liu</a>.
       My research centers on building capable, autonomous <b>code agents</b> and
-      <b>RL scaling</b> — continuously scaling reinforcement learning to push the
-      frontier of model capabilities. My work spans the full stack from training data
-      and long-horizon reinforcement learning to reward modeling.
+      <b>RL scaling</b> — continuously scaling reinforcement learning to elevate
+      model capabilities and generalization across open-ended, complex tasks. My work
+      spans the full stack from training data and long-horizon reinforcement learning
+      to reward modeling.
       I'm always happy to connect and collaborate with fellow researchers and engineers.
     </p>
   </div>
