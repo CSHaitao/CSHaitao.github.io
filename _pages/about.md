@@ -45,6 +45,12 @@ redirect_from:
   <ul class="t-log t-log--plain">
     <li class="t-log__item">
       <div class="t-log__body">
+        <span class="t-log__org">Tencent <span class="t-dim">HY</span></span>
+        <p>Contributed to <b>HY3 / HY4-Preview / HY4</b> model improvements, focusing on <b>scaling RL tasks</b> and <b>scaling RL training</b> — responsible for unified <b>Agent RL</b> training and continuously scaling training data and context length for scalable capability gains. If you are interested in RL scaling and have strong RL experience, feel free to <a href="mailto:liht22@mails.tsinghua.edu.cn">reach out</a>.</p>
+      </div>
+    </li>
+    <li class="t-log__item">
+      <div class="t-log__body">
         <span class="t-log__org">Moonshot AI <span class="t-dim">Kimi</span></span>
         <span class="t-log__role">Research Intern</span>
         <p>Optimized <b>agentic coding</b> capabilities for <b>Kimi K2.5 / K2.6</b>, with a focus on improving real-world user experience.</p>
